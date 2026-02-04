@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+  SITE THEME CONFIGURATION - Premium Teal
+  Studio Dentistico Emmedental
+*/
+
+@layer base {
+  :root {
+    /* Premium Teal Palette */
+    --background: 0 0% 100%;
+    --foreground: 210 20% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 20% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 20% 16%;
+
+    /* Primary: Dark Teal */
+    --primary: 180 45% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Light Teal */
+    --secondary: 180 25% 95%;
+    --secondary-foreground: 180 45% 28%;
+
+    /* Muted: Warm Gray */
+    --muted: 210 15% 96%;
+    --muted-foreground: 210 10% 45%;
+
+    /* Accent: Teal Light */
+    --accent: 180 35% 92%;
+    --accent-foreground: 180 45% 22%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 15% 90%;
+    --input: 210 15% 90%;
+    --ring: 180 45% 28%;
+
+    --radius: 0.625rem;
+
+    /* Custom tokens */
+    --surface-elevated: 0 0% 100%;
+    --text-subtle: 210 10% 55%;
+    --hero-overlay: 180 45% 28%;
+    
+    /* Gradient CTA */
+    --gradient-cta: linear-gradient(135deg, hsl(180 45% 28%) 0%, hsl(180 55% 38%) 100%);
+    
+    /* Shadows */
+    --shadow-card: 0 4px 20px -4px hsl(210 20% 16% / 0.08);
+    --shadow-card-hover: 0 8px 30px -4px hsl(210 20% 16% / 0.12);
+    --shadow-elevated: 0 10px 40px -8px hsl(210 20% 16% / 0.15);
+  }
+
+  .dark {
+    --background: 210 20% 10%;
+    --foreground: 210 15% 95%;
+
+    --card: 210 18% 14%;
+    --card-foreground: 210 15% 95%;
+
+    --popover: 210 18% 14%;
+    --popover-foreground: 210 15% 95%;
+
+    --primary: 180 50% 45%;
+    --primary-foreground: 210 20% 10%;
+
+    --secondary: 210 15% 20%;
+    --secondary-foreground: 180 50% 45%;
+
+    --muted: 210 15% 18%;
+    --muted-foreground: 210 10% 60%;
+
+    --accent: 180 30% 18%;
+    --accent-foreground: 180 50% 45%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 15% 22%;
+    --input: 210 15% 22%;
+    --ring: 180 50% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    @apply font-semibold tracking-tight text-foreground;
+  }
+}
+
+@layer components {
+  /* Card with soft shadow */
+  .card-elevated {
+    @apply bg-card rounded-lg;
+    box-shadow: var(--shadow-card);
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+  }
+
+  .card-elevated:hover {
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-2px);
+  }
+
+  /* CTA Gradient Button */
+  .btn-cta {
+    background: var(--gradient-cta);
+    @apply text-primary-foreground font-medium px-6 py-3 rounded-lg;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .btn-cta:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+  }
+
+  /* Section spacing */
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  /* Container */
+  .container-site {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Text subtle */
+  .text-subtle {
+    color: hsl(var(--text-subtle));
+  }
+
+  /* Fade-in animation */
+  .animate-fade-up {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .animate-fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Star rating */
+  .star-filled {
+    @apply text-amber-400;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
