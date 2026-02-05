@@ -58,19 +58,19 @@ export const SERVICES = [
     id: "igiene",
     title: "Igiene e Prevenzione",
     description: "Pulizia dentale professionale, controlli periodici e programmi di prevenzione per mantenere la salute del tuo sorriso.",
-    image: "service-checkup",
+    image: "IgienePrevenzione.png",
   },
   {
     id: "implantologia",
     title: "Implantologia",
     description: "Soluzioni implantari moderne per sostituire i denti mancanti con risultati naturali e duraturi.",
-    image: "service-implants",
+    image: "Implantologia.png",
   },
   {
     id: "sbiancamento",
     title: "Sbiancamento Dentale",
     description: "Trattamenti professionali per un sorriso più luminoso e bianco in totale sicurezza.",
-    image: "service-whitening",
+    image: "SbiancamentoDentale.png",
   },
   {
     id: "ortodonzia",
@@ -82,7 +82,7 @@ export const SERVICES = [
     id: "conservativa",
     title: "Odontoiatria Conservativa",
     description: "Trattamenti per carie, otturazioni estetiche e restauri dentali minimamente invasivi.",
-    image: "service-checkup",
+    image: "OdontoiatriaConservativa.png",
   },
   {
     id: "endodonzia",

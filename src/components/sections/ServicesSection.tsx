@@ -3,15 +3,21 @@ import { ArrowRight } from "lucide-react";
 import { SERVICES } from "@/config/siteConfig";
 
 import serviceCheckup from "@/assets/service-checkup.jpg";
+import serviceIgiene from "@/assets/IgienePrevenzione.png";
 import serviceImplants from "@/assets/service-implants.jpg";
-import serviceWhitening from "@/assets/service-whitening.jpg";
+import serviceImplantologia from "@/assets/Implantologia.png";
+import serviceWhitening from "@/assets/SbiancamentoDentale.png";
 import serviceOrthodontics from "@/assets/service-orthodontics.jpg";
+import serviceOrtodonziaConservativa from "@/assets/OdontoiatriaConservativa.png";
 
 const imageMap: Record<string, string> = {
   "service-checkup": serviceCheckup,
+  "IgienePrevenzione.png": serviceIgiene,
   "service-implants": serviceImplants,
-  "service-whitening": serviceWhitening,
+  "Implantologia.png": serviceImplantologia,
+  "SbiancamentoDentale.png": serviceWhitening,
   "service-orthodontics": serviceOrthodontics,
+  "OdontoiatriaConservativa.png": serviceOrtodonziaConservativa,
 };
 
 export function ServicesSection() {
@@ -30,7 +36,7 @@ export function ServicesSection() {
             Cure dentali complete
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Offriamo una gamma completa di servizi odontoiatrici per prenderci cura 
+            Offriamo una gamma completa di servizi odontoiatrici per prenderci cura
             del tuo sorriso a 360 gradi.
           </p>
         </div>

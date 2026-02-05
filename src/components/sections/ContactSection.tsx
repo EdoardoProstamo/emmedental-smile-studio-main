@@ -1,6 +1,5 @@
 import { Phone, MapPin, Clock, ExternalLink } from "lucide-react";
 import { SITE_CONFIG } from "@/config/siteConfig";
-import ctaImage from "@/assets/cta-clinic.jpg";
 
 export function ContactSection() {
   return (
@@ -10,7 +9,7 @@ export function ContactSection() {
           {/* Image with CTA overlay */}
           <div className="relative rounded-2xl overflow-hidden min-h-[400px]">
             <img
-              src={ctaImage}
+              src="./img/ingresso-clinica.jpg"
               alt="Esterno dello Studio Dentistico Emmedental a Monza"
               className="absolute inset-0 w-full h-full object-cover"
             />
